@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <span id="result"></span>
+
+    <script>
+        let userInput = prompt("enter a number")
+
+        if (userInput < 18) {
+            document.getElementById('result').innerHTML = "It is NOt voter"
+        }
+        else if (userInput > 18 && userInput <100 ) {
+            document.getElementById('result').innerHTML = "It is voter"
+
+        }
+        
+
+        else {
+            document.getElementById('result').innerHTML = "It is NOt voter"
+
+        }
+
+    </script>
+</body>
+
+</html>
