@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <label for="">Number1
+        <input type="text" id="number1">
+    </label><br><br>
+    <label for="">Number2
+        <input type="text" id="number2">
+    </label><br><br>
+    <label for="">Result: 
+        <span id="result">0
+
+        </span>
+    </label><br><br>
+    <button onclick="dosum()">+</button>
+    <button onclick="dosub()">-</button>
+    <button onclick="doMul()">X</button>
+    <button onclick="divi()">/</button>
+    <button onclick="per()">%</button>
+
+
+    <script>
+
+        function dosum() {
+            let n1 =Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let sum = n1 + n2;
+            document.getElementById('result').innerHTML = sum;
+        }
+        function dosub() {
+            let n1 =Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let sub = n1 - n2;
+            document.getElementById('result').innerHTML = sub;
+        }
+        function doMul() {
+            let n1 =Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let mul = n1 * n2;
+            document.getElementById('result').innerHTML = mul;
+        }
+        function divi() {
+            let n1 =Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let div = n1 / n2;
+            document.getElementById('result').innerHTML = div;
+        }
+        function per() {
+            let n1 =Number(document.getElementById('number1').value);
+            let n2 = Number(document.getElementById('number2').value);
+            let percen = n1*(n2/100);
+            document.getElementById('result').innerHTML = percen;
+        }
+
+    </script>
+</body>
+
+</html>

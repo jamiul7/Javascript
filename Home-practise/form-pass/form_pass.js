@@ -1,7 +1,7 @@
 function formDataSend(event){
 event.preventDefault();
 
-    let uName = document.getElementById('name').value;
+let uName = document.getElementById('name').value;
 let email = document.getElementById('email').value;
 let password = document.getElementById('password').value;
 let gender = document.querySelector('input[name="gender"]:checked');
