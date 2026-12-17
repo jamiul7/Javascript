@@ -1,43 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    
-<label for="">
-    Name
-    <input type="text" placeholder="Your name" id="name">
 
-</label><br><br>
-<small id="nameInfo"></small><br><br>
-<label for="">Email
+    <label for="">
+        Name
+        <input type="text" placeholder="Your name" id="name" oninput="checkName()">
 
-    <input type="email" id="email" placeholder="your Email">
-</label><br><br>
+    </label><br>
+    <small id="nameInfo"></small><br><br>
+    <label for="">Email
 
-<label for="">password</label>
-<input type="password" name="" id="password">
+        <input type="email" id="email" placeholder="your Email" oninput="checkEmail()"><br>
+        <small id="emailInfo"></small><br><br>
 
+    </label><br><br>
 
-
-
-<script>
-
-let email= document.getElementById('email').value;
-let password = document.getElementById('password').value;
-
-function checkName(){
-    let name = document.getElementById('name').value;
-    let info = document.getElementById('nameInfo');
-
-}
+    <label for="">password</label>
+    <input type="password" name="" id="password">
 
 
 
-</script>
+
+    <script>
+
+        let email = document.getElementById('email').value;
+        let password = document.getElementById('password').value;
+
+        function checkName() {
+            let name = document.getElementById('name').value;
+            let info = document.getElementById('nameInfo');
+
+            if (name.length == 0) {
+                let message = "name must not be empty";
+                info.innerHTML = message;
+                info.style.color = "red";
+                info.style.fontSize = "8px"
+            }
+            else if (!(name.length >= 4 && name.length <= 30)) {
+
+                let message = "Name must be between 4 to 30 character"
+                info.innerHTML = message;
+                info.style.color = "red";
+                info.style.fontSize = "8px"
+            }
+            else {
+                info.innerHTML = "";
+                let naInfo = document.getElementById('naInfo')
+                naInfo.innerHTML = "✅️Valid";
+                naInfo.style.color = "Green";
+            }
+        }
+
+
+        function checkEmail() {
+            let email = document.getElementById('email').value;
+            let info = document.getElementById('emailInfo')
+            let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+            if (email.length == 0) {
+                info.innerHTML = "❌";
+                info.style.color = "red";
+
+            }
+            else if (!pattern.test(email)) {
+                info.innerHTML = "❌";
+                info.style.color = "red";
+            }
+            else{
+                 info.innerHTML = "✅️";
+                info.style.color = "green";
+            }
+
+        }
+
+
+    </script>
 
 </body>
+
 </html>
