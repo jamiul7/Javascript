@@ -1,0 +1,161 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+
+
+.navbar {
+    box-shadow: 0 3px 18px #102b4612;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: #102b46;
+}
+
+.nav-link {
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #1769aa;
+}
+
+
+
+
+
+
+.stars{
+    color: #f3a52b;
+}
+.price{
+    color: #1769aa;
+    font-weight: 800;
+}
+
+.img img {
+    border-radius: 15px;
+}
+
+.bacground {
+    background-color: rgb(156, 180, 180);
+    width: 100%;
+    height: 600px;
+    border-radius: 8px;
+}
+
+
+/* about */
+
+.section {
+    font-size: calc(1.375rem + 1.5vw);
+    font-weight: 300;
+    line-height: 1.2;
+}
+.paragraph{
+    color: #738396;
+}
+
+
+.sections {
+    padding: 75px 0;
+}
+
+
+
+
+.btn-blue {
+    background: #102b46;
+    color: white;
+    border-radius: 30px;
+    padding: 11px 24px;
+    font-weight: 600;
+}
+    .btn {
+        transition: none;
+    }
+/* .btn-blue :hover{
+    background-color: aliceblue;
+} */
+
+
+.font {
+    text-align: center;
+    align-items: center;
+}
+
+.services {
+    margin-top: 70px;
+    margin-bottom: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    /* background-color: rgba(var(--bs-light-rgb), var(--bs-bg-opacity))!important; */
+}
+
+.category {
+    padding: 25px 18px;
+    text-align: center;
+}
+
+.category {
+    border: 0;
+    border-radius: 16px;
+    box-shadow:0 8px 25px #102b4610;
+    height: 100%;
+
+
+}
+
+
+.gallery {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.review {
+
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px #102b4610;
+    height: 100%;
+    padding: 25px;
+}
+
+.contact {
+    background-color: rgb(16, 43, 70);
+    color: white;
+    border-radius: 20px;
+    padding: 45px 25px;
+}
+
+
+.footer a {
+    color: #c8d4df;
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 50px;
+    background-color: #091d30;
+    padding: 35px 0;
+    color: aliceblue;
+
+}
