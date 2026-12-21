@@ -6,31 +6,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Foodie House</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"> -->
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
+            <div class="container">
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
-        <div class="container">
-
-            <!-- Logo -->
+          
+        
             <a class="navbar-brand fs-4 fw-bold" href="#home">
                 <i class="bi bi-egg-fried text-primary"></i>
                 Foodie<span class="text-primary">House.</span>
             </a>
 
-            <!-- Mobile Toggle Button -->
+   
+            
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <!-- Menu Items -->
+    
             <div class="collapse navbar-collapse" id="navMenu">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
@@ -65,13 +71,71 @@
                 </ul>
             </div>
         </div>
-    </nav>
+    </nav> -->
+
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fs-4 fw-bold" href="#home">
+      <i class="bi bi-egg-fried text-primary"></i>
+      Foodie<span class="text-primary">House.</span>
+    </a>
+
+    <!-- Mobile Toggle Button -->
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Items -->
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-primary rounded-pill px-4"
+             href="#contact">Order Now</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
 
     <!-- home -->
 
     <header style="padding:10px" id="home">
         <div class="bacground  row align-items-center g-6">
-            <div class="col-lg-6 font">
+            <div class="col-lg-6 font" style="line-height: 0;">
                 <h5>Welcome to Foodie House</h5><br>
                 <h1>Fresh Food.</h1><br>
                 <h1>Great Taste.</h1><br>
@@ -80,10 +144,11 @@
                     <br>food
                     is
                     just
-                    one click away.</h6>
+                    one click away.
+                </h6>
             </div>
             <div class=" img col-lg-6">
-                <img src="Image/photo-1547592180-85f173990554.jpg" alt="" style="width: 600px; height: 400px;">
+                <img src="Image/photo-1547592180-85f173990554.jpg" alt="" style="width: 550px; height: 400px;">
             </div>
 
         </div>
@@ -93,11 +158,11 @@
     <div class="sections" id="about">
         <div class="">
 
-            <div class="bg-light  row align-items-center g-6 " >
+            <div class="bg-light  row align-items-center g-6 ">
 
 
                 <div class=" img col-lg-6">
-                    <img src="Image/bacground.jpg" alt="" style="width: 600px; ">
+                    <img src="Image/bacground.jpg" alt="" style="width: 600px; padding-left: 10px;">
                 </div>
 
                 <div class="col-lg-6 ">
@@ -213,7 +278,7 @@
             <h6 style="color: #738396; font-weight: 200; margin-bottom: 20px;">Try some of our customer favourites.
             </h6>
         </div>
-        <div class="row row-cols-1 row-cols-md-4 g-4">
+        <div class="row row-cols-1 row-cols-md-4 g-4 mb-4">
             <div class="col">
                 <div class="card h-80">
                     <img src="Image/photo-1513104890138-7c749659a591.jpg" class="card-img-top" alt="...">
@@ -272,17 +337,20 @@
         <section class="section bg-light" id="gallery">
             <div class="container text-center">
 
-                <p class="text-primary fw-bold text-uppercase">
-                    Our Gallery
-                </p>
+                <div class="pt-4">
+                    <p class="text-primary  text-uppercase"
+                        style="font-weight: 600; color: #0d6efd; margin-top: 30px; ">
+                        Our Gallery
+                    </p>
 
-                <h2 class="section-title display-6 mb-3">
-                    A Taste of Foodie House
-                </h2>
+                    <h3 class="section-title display-6 mb-3" style="font-weight: 800; color: #102b46;">
+                        A Taste of Foodie House
+                    </h3>
+                </div>
 
-                <p class="muted mb-5">
+                <!-- <p class="muted mb-5">
                     Explore our delicious food collection.
-                </p>
+                </p> -->
 
                 <div class="row g-4 gallery">
 
@@ -382,12 +450,12 @@
                 <h4 class="text-white fw-bold">Ready to Order Your Food?</h4>
                 <span>Dhaka, Bangladesh · +880 1744-383099 · jamiulislam156.com</span>
                 <div class="mb-3 footer">
-                    <a href="" id="#home">Home</a>
-                    <a href="" id="#about">About</a>
-                    <a href="" id="#menu">Menu</a>
+                    <a href="#home" id="">Home</a>
+                    <a href="#about" id="">About</a>
+                    <a href="#menu" id="">Menu</a>
                     <small>© 2026 Foodie House. One Page Website.</small>
-                    <a href="" id="#gallery">Gallery</a>
-                    <a href="" id="#contact">Contact</a>
+                    <a href="#gallery" id="">Gallery</a>
+                    <a href="#contact" id="">Contact</a>
 
                 </div>
             </div>
@@ -403,6 +471,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
+    <!-- <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script> -->
 </body>
 
 </html>
