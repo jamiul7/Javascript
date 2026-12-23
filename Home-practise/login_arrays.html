@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+
+
+        let names = ['Runa', 'Radiya', 'Bushra', 'Rimu', 'Himu', 'biva']
+        let passwords = ['123', '456', '789', '101', '987', '654'];
+        let userInput = (prompt("Enter a User Name")).toLocaleLowerCase();
+
+        for (let i = 0; i < names.length; i++) {
+            if (userInput == names[i].toLocaleLowerCase()) {
+                let index = i;
+                let password = prompt('Enter ur Password');
+
+                if (password == passwords[index]) {
+                    document.write("Welcome " + userInput);
+
+                }
+                else {
+                    document.write('password is incorrect');
+                }
+                break;
+            }
+
+            if( i == names.length-1){
+document.write('User name is incorrect')
+            }
+
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>
