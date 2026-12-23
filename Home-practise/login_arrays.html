@@ -15,10 +15,10 @@
 
         let names = ['Runa', 'Radiya', 'Bushra', 'Rimu', 'Himu', 'biva']
         let passwords = ['123', '456', '789', '101', '987', '654'];
-        let userInput = (prompt("Enter a User Name")).toLocaleLowerCase();
+        let userInput = (prompt("Enter a User Name")).to();
 
         for (let i = 0; i < names.length; i++) {
-            if (userInput == names[i].toLocaleLowerCase()) {
+            if (userInput == names[i].toLowerCase()) {
                 let index = i;
                 let password = prompt('Enter ur Password');
 
@@ -32,8 +32,8 @@
                 break;
             }
 
-            if( i == names.length-1){
-document.write('User name is incorrect')
+            if (i == names.length - 1) {
+                document.write('User name is incorrect')
             }
 
         }
